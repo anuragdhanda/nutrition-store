@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" role="img" aria-label="Wellcore Multi detail">
+    
+  <defs>
+    <filter id="dropShadow" x="-30%" y="-30%" width="160%" height="180%">
+      <feDropShadow dx="0" dy="22" stdDeviation="18" flood-color="#0A0A0A" flood-opacity="0.16"/>
+    </filter>
+    <filter id="softShadow" x="-30%" y="-30%" width="160%" height="180%">
+      <feDropShadow dx="0" dy="10" stdDeviation="8" flood-color="#0A0A0A" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+
+    <rect width="1000" height="1000" fill="#0A0A0A"/>
+    <text x="80" y="176" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#C9A24B" letter-spacing="4">SHRI RAM NUTRITION</text>
+    <line x1="80" y1="205" x2="920" y2="205" stroke="#FFFFFF" stroke-opacity="0.16"/>
+    <text x="918" y="176" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#FFFFFF" opacity="0.45" letter-spacing="2">WELLCORE</text>
+    <circle cx="748" cy="314" r="194" fill="#C9A24B" opacity="0.12"/>
+    
+    <g transform="translate(72 150) rotate(-4 500 500) scale(0.76)" filter="url(#dropShadow)">
+      <ellipse cx="500" cy="882" rx="252" ry="34" fill="#0A0A0A" opacity="0.12"/>
+      <rect x="348" y="340" width="304" height="500" rx="72" fill="#F6F4EF"/>
+      <path d="M430 342h140v52h-140z" fill="#F6F4EF"/>
+      <rect x="407" y="286" width="186" height="72" rx="16" fill="#E7E2D8"/><path d="M422 302h156M420 320h160" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="3"/>
+      
+      <rect x="372" y="442" width="256" height="300" rx="10" fill="#0A0A0A"/>
+      <rect x="372" y="442" width="256" height="11" fill="#C9A24B"/>
+      <text x="500" y="485" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF" letter-spacing="3">SHRI RAM NUTRITION</text>
+      <text x="500" y="508" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#FFFFFF" opacity="0.55" letter-spacing="2">WELLCORE</text>
+      <line x1="402" y1="524" x2="598" y2="524" stroke="#FFFFFF" stroke-opacity="0.14"/>
+      <text x="500" y="572" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" fill="#FFFFFF" letter-spacing="-0.8">Wellcore Multi</text>
+      <text x="500" y="678" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#FFFFFF" opacity="0.75">Unflavoured</text>
+      <rect x="458" y="693" width="84" height="25" rx="12" fill="#FFFFFF"/>
+      <text x="500" y="710" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700" fill="#0A0A0A">60 tabs</text>
+    
+    </g>
+  
+    <text x="78" y="850" font-family="Arial, Helvetica, sans-serif" font-size="122" font-weight="700" fill="#FFFFFF" letter-spacing="-4">23</text>
+    <text x="82" y="890" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#C9A24B" letter-spacing="5">VITAMINS</text>
+    <text x="920" y="876" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#FFFFFF" opacity="0.5">BATCH CHECKED</text>
+    <text x="920" y="900" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#FFFFFF" opacity="0.5">100% AUTHENTIC</text>
+  </svg>

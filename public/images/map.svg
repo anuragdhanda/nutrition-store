@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-label="Stylised map placeholder showing Shri Ram Nutrition in Narwana">
+    <rect width="1200" height="800" fill="#EDEAE3"/>
+    <g fill="#F8F7F4" stroke="#DDD8CD" stroke-width="2">
+      <rect x="56" y="54" width="240" height="146" rx="8"/>
+      <rect x="340" y="54" width="250" height="146" rx="8"/>
+      <rect x="640" y="54" width="190" height="146" rx="8"/>
+      <rect x="882" y="54" width="262" height="146" rx="8"/>
+      <rect x="56" y="256" width="240" height="178" rx="8"/>
+      <rect x="340" y="256" width="250" height="178" rx="8"/>
+      <rect x="640" y="256" width="190" height="178" rx="8"/>
+      <rect x="882" y="256" width="262" height="178" rx="8"/>
+      <rect x="56" y="484" width="240" height="234" rx="8"/>
+      <rect x="340" y="484" width="250" height="234" rx="8"/>
+      <rect x="640" y="484" width="190" height="234" rx="8"/>
+      <rect x="882" y="484" width="262" height="234" rx="8"/>
+    </g>
+    <path d="M0 222h1200M0 456h1200M316 0v800M618 0v800M854 0v800" stroke="#FFFFFF" stroke-width="28"/>
+    <path d="M0 222h1200M0 456h1200M316 0v800M618 0v800M854 0v800" stroke="#D7D2C7" stroke-width="2"/>
+    <path d="M0 742c140-80 270-104 420-58s284 48 430-8 242-76 350-52" fill="none" stroke="#C9C3B7" stroke-width="10"/>
+    <text x="64" y="200" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#0A0A0A" opacity="0.4" letter-spacing="3">NARWANA / JIND</text>
+    <text x="64" y="430" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#0A0A0A" opacity="0.35" letter-spacing="2">MAIN MARKET ROAD</text>
+    <text x="1128" y="760" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#0A0A0A" opacity="0.35" letter-spacing="2">MAP PLACEHOLDER</text>
+    <g transform="translate(618 414)">
+      <circle r="52" fill="#0A0A0A" opacity="0.14"/>
+      <path d="M0-56c-27 0-48 21-48 48 0 37 48 76 48 76s48-39 48-76c0-27-21-48-48-48z" fill="#0A0A0A"/>
+      <circle cy="-8" r="17" fill="#C9A24B"/>
+      <rect x="-163" y="66" width="326" height="62" rx="31" fill="#0A0A0A"/>
+      <text x="0" y="104" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF" letter-spacing="1">SHRI RAM NUTRITION</text>
+    </g>
+  </svg>

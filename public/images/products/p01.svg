@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" role="img" aria-label="Optimum Nutrition Gold Standard Whey packshot">
+    
+  <defs>
+    <filter id="dropShadow" x="-30%" y="-30%" width="160%" height="180%">
+      <feDropShadow dx="0" dy="22" stdDeviation="18" flood-color="#0A0A0A" flood-opacity="0.16"/>
+    </filter>
+    <filter id="softShadow" x="-30%" y="-30%" width="160%" height="180%">
+      <feDropShadow dx="0" dy="10" stdDeviation="8" flood-color="#0A0A0A" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+
+    <ellipse cx="500" cy="870" rx="286" ry="42" fill="#0A0A0A" opacity="0.05"/>
+    <circle cx="500" cy="500" r="356" fill="#ECE9E2" opacity="0.7"/>
+    <line x1="90" y1="855" x2="910" y2="855" stroke="#0A0A0A" stroke-opacity="0.09"/>
+    <text x="90" y="900" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#0A0A0A" opacity="0.42" letter-spacing="3">SHRI RAM NUTRITION / NARWANA</text>
+    <text x="912" y="900" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#0A0A0A" opacity="0.42" letter-spacing="2">1 KG</text>
+    
+    <g transform="translate(0 0) rotate(0 500 500) scale(1)" filter="url(#dropShadow)">
+      <ellipse cx="500" cy="882" rx="252" ry="34" fill="#0A0A0A" opacity="0.12"/>
+      <rect x="286" y="308" width="428" height="528" rx="42" fill="#0A0A0A"/>
+      
+      <rect x="304" y="326" width="15" height="492" rx="8" fill="#FFFFFF" opacity="0.09"/>
+      <text x="686" y="814" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#0A0A0A" opacity="0" letter-spacing="1">BATCH CHECKED</text>
+    
+      
+      <rect x="264" y="250" width="472" height="82" rx="24" fill="#242424"/>
+      <rect x="304" y="232" width="392" height="34" rx="17" fill="#0A0A0A"/>
+      <path d="M320 282h360" stroke="#FFFFFF" stroke-opacity="0.13" stroke-width="3"/>
+    
+      
+      <rect x="328" y="390" width="344" height="350" rx="10" fill="#F5F2EB"/>
+      <rect x="328" y="390" width="344" height="12" fill="#C9A24B"/>
+      <text x="500" y="438" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#0A0A0A" letter-spacing="3.3">SHRI RAM NUTRITION</text>
+      <text x="500" y="462" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#0A0A0A" opacity="0.55" letter-spacing="2">OPTIMUM NUTRITION</text>
+      <line x1="360" y1="478" x2="640" y2="478" stroke="#0A0A0A" stroke-opacity="0.14"/>
+      <text x="500" y="525" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700" fill="#0A0A0A" letter-spacing="-0.8">Gold Standard</text><text x="500" y="559" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700" fill="#0A0A0A" letter-spacing="-0.8">Whey</text>
+      <text x="500" y="674" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#0A0A0A" opacity="0.8">Double Rich Chocolate</text>
+      <rect x="454" y="691" width="92" height="26" rx="13" fill="#0A0A0A"/>
+      <text x="500" y="709" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" fill="#F5F2EB">1 kg</text>
+    
+    </g>
+  
+  </svg>

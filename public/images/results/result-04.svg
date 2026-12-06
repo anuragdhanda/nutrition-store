@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-label="Sneha's transformation video thumbnail">
+      <rect width="800" height="1000" fill="#E7E3DA"/>
+      <circle cx="400" cy="385" r="272" fill="#D5CFC2"/>
+      <circle cx="400" cy="340" r="102" fill="#0A0A0A" opacity="0.9"/>
+      <path d="M184 820c26-190 103-292 216-292s190 102 216 292z" fill="#0A0A0A" opacity="0.9"/>
+      <path d="M238 1000c28-162 84-246 162-246s134 84 162 246" fill="none" stroke="#C9A24B" stroke-width="8"/>
+      <line x1="58" y1="98" x2="742" y2="98" stroke="#0A0A0A" stroke-opacity="0.25"/>
+      <text x="58" y="75" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#C9A24B" letter-spacing="3">REAL RESULT / 04</text>
+      <text x="742" y="75" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#0A0A0A" opacity="0.5" letter-spacing="2">NARWANA</text>
+      <text x="58" y="920" font-family="Arial, Helvetica, sans-serif" font-size="98" font-weight="700" fill="#0A0A0A" letter-spacing="-4">-9 KG</text>
+      <text x="62" y="958" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#0A0A0A" opacity="0.55" letter-spacing="3">SNEHA / SHRI RAM NUTRITION</text>
+    </svg>

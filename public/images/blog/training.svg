@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-label="A beginner training split">
+      <rect width="1200" height="800" fill="#E8E4DA"/>
+      <circle cx="950" cy="220" r="280" fill="#C9A24B" opacity="0.12"/>
+      <text x="64" y="104" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#0A0A0A" opacity="0.6" letter-spacing="4">THE SRN JOURNAL / 05</text>
+      <text x="58" y="494" font-family="Arial, Helvetica, sans-serif" font-size="222" font-weight="700" fill="#0A0A0A" letter-spacing="-10">TRAIN</text>
+      <line x1="64" y1="590" x2="1136" y2="590" stroke="#0A0A0A" stroke-opacity="0.18"/>
+      <text x="64" y="650" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#0A0A0A" opacity="0.72" letter-spacing="1">A beginner training split</text>
+      <text x="1136" y="720" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#0A0A0A" opacity="0.45" letter-spacing="2">SHRI RAM NUTRITION / NARWANA</text>
+    </svg>

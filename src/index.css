@@ -1,0 +1,144 @@
+@import '@fontsource-variable/inter';
+@import '@fontsource/oswald/400.css';
+@import '@fontsource/oswald/500.css';
+@import '@fontsource/oswald/600.css';
+@import '@fontsource/oswald/700.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    @apply scroll-smooth;
+  }
+
+  body {
+    @apply bg-paper font-sans text-ink antialiased;
+    min-width: 320px;
+  }
+
+  .dark body {
+    @apply bg-ink text-paper;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    @apply font-display font-medium;
+  }
+
+  ::selection {
+    @apply bg-gold text-ink;
+  }
+
+  :focus-visible {
+    @apply outline-none ring-2 ring-gold ring-offset-2 ring-offset-paper;
+  }
+
+  .dark :focus-visible {
+    @apply ring-offset-ink;
+  }
+
+  img {
+    @apply select-none;
+  }
+}
+
+@layer components {
+  .container-wide {
+    @apply mx-auto w-full max-w-[1440px] px-4 sm:px-6 lg:px-10 xl:px-12;
+  }
+
+  .eyebrow {
+    @apply font-display text-[11px] font-medium uppercase tracking-[0.2em] text-muted;
+  }
+
+  .display-title {
+    @apply font-display font-medium leading-[0.95] tracking-[-0.025em];
+  }
+
+  .section-space {
+    @apply py-14 sm:py-20 lg:py-24;
+  }
+
+  .hide-scrollbar {
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+  }
+
+  .hide-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+
+  .focus-ring {
+    @apply focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold focus-visible:ring-offset-2 focus-visible:ring-offset-paper dark:focus-visible:ring-offset-ink;
+  }
+
+  .link-underline {
+    @apply relative after:absolute after:-bottom-0.5 after:left-0 after:h-px after:w-0 after:bg-gold after:transition-all after:duration-300 hover:after:w-full;
+  }
+
+  .product-media {
+    @apply relative overflow-hidden bg-soft dark:bg-white/[0.04];
+  }
+
+  .skeleton {
+    @apply relative overflow-hidden bg-line/70 dark:bg-white/10;
+  }
+
+  .skeleton::after {
+    @apply absolute inset-0 -translate-x-full animate-shimmer bg-gradient-to-r from-transparent via-paper/50 to-transparent content-[''];
+    @apply dark:via-white/10;
+  }
+
+  .input-base {
+    @apply h-11 w-full rounded-md border border-line bg-paper px-3.5 text-sm text-ink placeholder:text-muted focus:border-ink focus:outline-none focus:ring-1 focus:ring-ink dark:border-white/15 dark:bg-white/5 dark:text-paper dark:placeholder:text-white/45 dark:focus:border-gold dark:focus:ring-gold;
+  }
+
+  .paper-card {
+    @apply border border-line bg-paper dark:border-white/10 dark:bg-ink;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .text-pretty {
+    text-wrap: pretty;
+  }
+
+  .safe-bottom {
+    padding-bottom: env(safe-area-inset-bottom);
+  }
+
+  .no-horizontal-scroll {
+    overflow-x: clip;
+  }
+
+  .vertical-label {
+    writing-mode: vertical-rl;
+    transform: rotate(180deg);
+  }
+}
+
+/* Respect reduced-motion preferences everywhere. */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto !important;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}

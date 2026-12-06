@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" role="img" aria-label="OZiva OZiva Fat Burner packshot">
+    
+  <defs>
+    <filter id="dropShadow" x="-30%" y="-30%" width="160%" height="180%">
+      <feDropShadow dx="0" dy="22" stdDeviation="18" flood-color="#0A0A0A" flood-opacity="0.16"/>
+    </filter>
+    <filter id="softShadow" x="-30%" y="-30%" width="160%" height="180%">
+      <feDropShadow dx="0" dy="10" stdDeviation="8" flood-color="#0A0A0A" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+
+    <ellipse cx="500" cy="870" rx="286" ry="42" fill="#0A0A0A" opacity="0.05"/>
+    <circle cx="500" cy="500" r="356" fill="#ECE9E2" opacity="0.7"/>
+    <line x1="90" y1="855" x2="910" y2="855" stroke="#0A0A0A" stroke-opacity="0.09"/>
+    <text x="90" y="900" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#0A0A0A" opacity="0.42" letter-spacing="3">SHRI RAM NUTRITION / NARWANA</text>
+    <text x="912" y="900" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#0A0A0A" opacity="0.42" letter-spacing="2">60 CAPS</text>
+    
+    <g transform="translate(0 0) rotate(0 500 500) scale(1)" filter="url(#dropShadow)">
+      <ellipse cx="500" cy="882" rx="252" ry="34" fill="#0A0A0A" opacity="0.12"/>
+      <rect x="348" y="340" width="304" height="500" rx="72" fill="#1C1C1C"/>
+      <path d="M430 342h140v52h-140z" fill="#1C1C1C"/>
+      <rect x="407" y="286" width="186" height="72" rx="16" fill="#2B2B2B"/><path d="M422 302h156M420 320h160" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="3"/>
+      
+      <rect x="372" y="442" width="256" height="300" rx="10" fill="#FFFFFF"/>
+      <rect x="372" y="442" width="256" height="11" fill="#C9A24B"/>
+      <text x="500" y="485" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#0A0A0A" letter-spacing="3">SHRI RAM NUTRITION</text>
+      <text x="500" y="508" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#0A0A0A" opacity="0.55" letter-spacing="2">OZIVA</text>
+      <line x1="402" y1="524" x2="598" y2="524" stroke="#0A0A0A" stroke-opacity="0.14"/>
+      <text x="500" y="572" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" fill="#0A0A0A" letter-spacing="-0.8">OZiva Fat</text><text x="500" y="602" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" fill="#0A0A0A" letter-spacing="-0.8">Burner</text>
+      <text x="500" y="678" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#0A0A0A" opacity="0.75">Unflavoured</text>
+      <rect x="458" y="693" width="84" height="25" rx="12" fill="#0A0A0A"/>
+      <text x="500" y="710" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">60 caps</text>
+    
+    </g>
+  
+  </svg>

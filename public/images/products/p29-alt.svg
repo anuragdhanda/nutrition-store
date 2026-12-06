@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" role="img" aria-label="Peanut Butter detail">
+    
+  <defs>
+    <filter id="dropShadow" x="-30%" y="-30%" width="160%" height="180%">
+      <feDropShadow dx="0" dy="22" stdDeviation="18" flood-color="#0A0A0A" flood-opacity="0.16"/>
+    </filter>
+    <filter id="softShadow" x="-30%" y="-30%" width="160%" height="180%">
+      <feDropShadow dx="0" dy="10" stdDeviation="8" flood-color="#0A0A0A" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+
+    <rect width="1000" height="1000" fill="#0A0A0A"/>
+    <text x="80" y="176" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#C9A24B" letter-spacing="4">SHRI RAM NUTRITION</text>
+    <line x1="80" y1="205" x2="920" y2="205" stroke="#FFFFFF" stroke-opacity="0.16"/>
+    <text x="918" y="176" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#FFFFFF" opacity="0.45" letter-spacing="2">NAKPRO</text>
+    <circle cx="748" cy="314" r="194" fill="#C9A24B" opacity="0.12"/>
+    
+    <g transform="translate(72 150) rotate(-4 500 500) scale(0.76)" filter="url(#dropShadow)">
+      <ellipse cx="500" cy="882" rx="252" ry="34" fill="#0A0A0A" opacity="0.12"/>
+      
+      <path d="M386 330h228c22 0 40 18 40 40v392c0 36-26 66-62 70H408c-36-4-62-34-62-70V370c0-22 18-40 40-40z" fill="#0A0A0A"/>
+      <path d="M366 440h268v234H366z" fill="#0A0A0A" opacity="0.7"/>
+      <path d="M384 350h232" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="8" stroke-linecap="round"/>
+    
+      
+      
+      <rect x="354" y="260" width="292" height="96" rx="24" fill="#242424"/>
+      <rect x="392" y="242" width="216" height="30" rx="15" fill="#0A0A0A"/>
+      <path d="M658 350c46 10 62 54 52 104-8 40-30 68-58 84" fill="none" stroke="#0A0A0A" stroke-width="18" stroke-linecap="round"/>
+    
+      
+      <rect x="402" y="458" width="196" height="196" rx="8" fill="#F5F2EB"/>
+      <rect x="402" y="458" width="196" height="9" fill="#C9A24B"/>
+      <text x="500" y="493" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700" fill="#0A0A0A" letter-spacing="2.4">SHRI RAM</text>
+      <text x="500" y="511" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#0A0A0A" opacity="0.55" letter-spacing="2">NUTRITION</text>
+      <text x="500" y="557" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700" fill="#0A0A0A">SHAKER</text>
+      <text x="500" y="581" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#0A0A0A" opacity="0.6">1 kg</text>
+      <line x1="432" y1="603" x2="568" y2="603" stroke="#0A0A0A" stroke-opacity="0.2"/>
+      <text x="500" y="626" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="700" fill="#0A0A0A" letter-spacing="1.5">LEAK PROOF</text>
+    
+    </g>
+  
+    <text x="78" y="850" font-family="Arial, Helvetica, sans-serif" font-size="122" font-weight="700" fill="#FFFFFF" letter-spacing="-4">28G</text>
+    <text x="82" y="890" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#C9A24B" letter-spacing="5">PROTEIN</text>
+    <text x="920" y="876" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#FFFFFF" opacity="0.5">BATCH CHECKED</text>
+    <text x="920" y="900" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#FFFFFF" opacity="0.5">100% AUTHENTIC</text>
+  </svg>
