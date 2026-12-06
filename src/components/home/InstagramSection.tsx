@@ -1,4 +1,4 @@
-import { ArrowUpRight, Instagram } from 'lucide-react'
+import { ArrowUpRight, Camera } from 'lucide-react'
 import { SectionHeader } from '@/components/ui/SectionHeader'
 import { SITE } from '@/data/site'
 
@@ -24,7 +24,7 @@ export function InstagramSection() {
               rel="noreferrer"
               className="inline-flex min-h-11 items-center gap-2 rounded-md border-2 border-ink px-4 text-sm font-semibold transition hover:-translate-y-0.5 hover:border-gold focus-ring dark:border-paper dark:hover:border-gold"
             >
-              <Instagram className="h-4 w-4" aria-hidden="true" />
+              <Camera className="h-4 w-4" aria-hidden="true" />
               {SITE.instagramHandle}
             </a>
           }
@@ -48,7 +48,7 @@ export function InstagramSection() {
               />
               <span className="absolute inset-0 bg-ink/0 transition-colors group-hover:bg-ink/25" />
               <span className="absolute right-2 top-2 inline-flex h-7 w-7 items-center justify-center rounded-full bg-ink/80 text-paper backdrop-blur-sm transition group-hover:bg-gold group-hover:text-ink">
-                <Instagram className="h-3.5 w-3.5" aria-hidden="true" />
+                <Camera className="h-3.5 w-3.5" aria-hidden="true" />
               </span>
               <span className="absolute bottom-2 left-2 hidden items-center gap-1 text-[10px] font-semibold text-paper opacity-0 transition-opacity group-hover:opacity-100 sm:flex">
                 View post <ArrowUpRight className="h-3 w-3" aria-hidden="true" />

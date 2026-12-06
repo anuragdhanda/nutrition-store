@@ -1,4 +1,4 @@
-import { Instagram, Mail, MapPin, Phone, Youtube } from 'lucide-react'
+import { Camera, Mail, MapPin, Phone, Video } from 'lucide-react'
 import { Link } from 'react-router-dom'
 import { Newsletter } from '@/components/layout/Newsletter'
 import { Logo } from '@/components/ui/Logo'
@@ -57,7 +57,7 @@ export function Footer() {
                   className="inline-flex h-11 w-11 items-center justify-center rounded-full border border-line transition hover:border-ink focus-ring dark:border-white/15 dark:hover:border-gold"
                   aria-label="Shri Ram Nutrition on Instagram"
                 >
-                  <Instagram className="h-4 w-4" aria-hidden="true" />
+                  <Camera className="h-4 w-4" aria-hidden="true" />
                 </a>
                 <a
                   href="https://www.youtube.com"
@@ -66,7 +66,7 @@ export function Footer() {
                   className="inline-flex h-11 w-11 items-center justify-center rounded-full border border-line transition hover:border-ink focus-ring dark:border-white/15 dark:hover:border-gold"
                   aria-label="Shri Ram Nutrition on YouTube"
                 >
-                  <Youtube className="h-4 w-4" aria-hidden="true" />
+                  <Video className="h-4 w-4" aria-hidden="true" />
                 </a>
                 <a
                   href={whatsappLink('Hi Shri Ram Nutrition!')}

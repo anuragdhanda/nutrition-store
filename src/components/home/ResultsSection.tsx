@@ -1,4 +1,4 @@
-import { ArrowUpRight, Instagram, Play } from 'lucide-react'
+import { ArrowUpRight, Camera, Play } from 'lucide-react'
 import { Link } from 'react-router-dom'
 import { buttonStyles } from '@/components/ui/Button'
 import { SectionHeader } from '@/components/ui/SectionHeader'
@@ -33,7 +33,7 @@ export function ResultsSection({ limit = 4, includeStats = true }: ResultsSectio
                 className: 'border-paper/30 bg-transparent text-paper hover:bg-paper/10',
               })}
             >
-              <Instagram className="h-4 w-4" aria-hidden="true" />
+              <Camera className="h-4 w-4" aria-hidden="true" />
               See more on Instagram
             </a>
           }

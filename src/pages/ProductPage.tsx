@@ -8,7 +8,7 @@ import {
   MessageCircle,
   Plus,
   RotateCcw,
-  SearchPlus,
+  ZoomIn,
   ShieldCheck,
   ShoppingBag,
   Truck,
@@ -226,7 +226,7 @@ function ProductDetail({ product }: { product: Product }) {
                     className="absolute bottom-3 right-3 inline-flex h-11 items-center gap-2 rounded-full border border-line bg-paper/95 px-3 text-[10px] font-semibold shadow-sm backdrop-blur-sm transition hover:border-ink focus-ring dark:border-white/15 dark:bg-ink/90 dark:hover:border-gold"
                     aria-label={zoomed ? 'Reset image zoom' : 'Zoom product image'}
                   >
-                    <SearchPlus className="h-4 w-4" aria-hidden="true" />
+                    <ZoomIn className="h-4 w-4" aria-hidden="true" />
                     {zoomed ? 'Reset' : 'Zoom'}
                   </button>
                 </div>
