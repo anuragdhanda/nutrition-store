@@ -21,7 +21,6 @@ import { QuantityStepper } from '@/components/ui/QuantityStepper'
 import { Rating } from '@/components/ui/Rating'
 import { SectionHeader } from '@/components/ui/SectionHeader'
 import { ProductCard } from '@/components/product/ProductCard'
-import { ProductImage } from '@/components/product/ProductImage'
 import { getProductBySlug, getRelatedProducts } from '@/data/products'
 import { useDocumentTitle } from '@/hooks/useDocumentTitle'
 import { discountPercent, formatINR } from '@/lib/utils'
@@ -250,7 +249,7 @@ function ProductDetail({ product }: { product: Product }) {
               <button
                 type="button"
                 onClick={() => setActiveTab('reviews')}
-                className="rounded focus-ring"
+                className="inline-flex min-h-11 items-center rounded focus-ring"
                 aria-label="Jump to reviews"
               >
                 <Rating rating={product.rating} reviewsCount={product.reviewsCount} size="md" />
@@ -286,7 +285,7 @@ function ProductDetail({ product }: { product: Product }) {
                       key={option}
                       type="button"
                       onClick={() => setFlavor(option)}
-                      className={`min-h-10 rounded border px-3.5 text-xs font-medium transition focus-ring ${
+                      className={`min-h-11 rounded border px-3.5 text-xs font-medium transition focus-ring ${
                         flavor === option
                           ? 'border-ink bg-ink text-paper dark:border-paper dark:bg-paper dark:text-ink'
                           : 'border-line text-ink hover:border-ink dark:border-white/20 dark:text-paper dark:hover:border-gold'
@@ -309,7 +308,7 @@ function ProductDetail({ product }: { product: Product }) {
                       key={option}
                       type="button"
                       onClick={() => setSize(option)}
-                      className={`min-h-10 rounded border px-3.5 text-xs font-medium transition focus-ring ${
+                      className={`min-h-11 rounded border px-3.5 text-xs font-medium transition focus-ring ${
                         size === option
                           ? 'border-ink bg-ink text-paper dark:border-paper dark:bg-paper dark:text-ink'
                           : 'border-line text-ink hover:border-ink dark:border-white/20 dark:text-paper dark:hover:border-gold'
@@ -607,7 +606,7 @@ function ProductDetail({ product }: { product: Product }) {
                                 helpful ? ids.filter((id) => id !== review.id) : [...ids, review.id],
                               )
                             }
-                            className={`mt-3 inline-flex min-h-8 items-center gap-1.5 text-[10px] transition ${
+                            className={`mt-3 inline-flex min-h-11 items-center gap-1.5 text-[10px] transition ${
                               helpful ? 'font-semibold text-ink dark:text-paper' : 'text-muted hover:text-ink dark:text-white/40 dark:hover:text-paper'
                             }`}
                           >

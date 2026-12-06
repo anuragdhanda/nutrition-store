@@ -1,4 +1,4 @@
-import { useEffect } from 'react'
+import { Suspense, useEffect } from 'react'
 import { Outlet, useLocation } from 'react-router-dom'
 import { AnnouncementBar } from '@/components/layout/AnnouncementBar'
 import { CartDrawer } from '@/components/layout/CartDrawer'
@@ -57,7 +57,18 @@ export function SiteLayout() {
         <AnnouncementBar />
         <Header />
         <main id="main-content" className="flex-1">
-          <Outlet />
+          <Suspense
+            fallback={
+              <div className="container-wide py-14" role="status" aria-live="polite">
+                <span className="sr-only">Loading page</span>
+                <div className="skeleton h-9 w-52 rounded" />
+                <div className="skeleton mt-4 h-4 w-full max-w-md rounded" />
+                <div className="skeleton mt-8 h-[46vh] min-h-[280px] w-full rounded-lg" />
+              </div>
+            }
+          >
+            <Outlet />
+          </Suspense>
         </main>
         <Footer />
       </div>

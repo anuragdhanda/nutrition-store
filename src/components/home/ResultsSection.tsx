@@ -5,6 +5,8 @@ import { SectionHeader } from '@/components/ui/SectionHeader'
 import { TESTIMONIALS } from '@/data/testimonials'
 import { SITE } from '@/data/site'
 
+const CURRENT_YEAR = new Date().getFullYear()
+
 interface ResultsSectionProps {
   limit?: number
   includeStats?: boolean
@@ -50,7 +52,7 @@ export function ResultsSection({ limit = 4, includeStats = true }: ResultsSectio
               <p className="mt-1 text-[10px] uppercase tracking-[0.12em] text-paper/45 sm:text-xs">Store rating</p>
             </div>
             <div className="px-2 sm:px-5">
-              <p className="font-display text-2xl font-semibold text-gold sm:text-4xl">{new Date().getFullYear() - SITE.foundedYear}+</p>
+              <p className="font-display text-2xl font-semibold text-gold sm:text-4xl">{CURRENT_YEAR - SITE.foundedYear}+</p>
               <p className="mt-1 text-[10px] uppercase tracking-[0.12em] text-paper/45 sm:text-xs">Years trusted</p>
             </div>
           </div>

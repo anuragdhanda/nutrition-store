@@ -55,7 +55,7 @@ export function NotFoundPage() {
             <Link
               key={link.label}
               to={link.to}
-              className="rounded-full border border-line px-3.5 py-2 text-xs font-medium transition hover:border-ink focus-ring dark:border-white/15 dark:hover:border-gold"
+              className="inline-flex min-h-11 items-center rounded-full border border-line px-4 text-xs font-medium transition hover:border-ink focus-ring dark:border-white/15 dark:hover:border-gold"
             >
               {link.label}
             </Link>

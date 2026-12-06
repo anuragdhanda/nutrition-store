@@ -269,7 +269,7 @@ export function ShopPage() {
                   setQuery('')
                   setVisibleCount(12)
                 }}
-                className="absolute right-2 top-1/2 inline-flex h-9 w-9 -translate-y-1/2 items-center justify-center rounded-full text-muted hover:bg-soft dark:hover:bg-white/10"
+                className="absolute right-1 top-1/2 inline-flex h-11 w-11 -translate-y-1/2 items-center justify-center rounded-full text-muted hover:bg-soft dark:hover:bg-white/10"
                 aria-label="Clear search"
               >
                 <X className="h-4 w-4" aria-hidden="true" />
@@ -327,7 +327,7 @@ export function ShopPage() {
                 key={chip.id}
                 type="button"
                 onClick={chip.remove}
-                className="inline-flex min-h-8 items-center gap-1.5 rounded-full border border-line bg-paper px-2.5 text-[10px] font-medium transition hover:border-ink focus-ring dark:border-white/15 dark:bg-white/5 dark:hover:border-gold"
+                className="inline-flex min-h-11 items-center gap-1.5 rounded-full border border-line bg-paper px-2.5 text-[10px] font-medium transition hover:border-ink focus-ring dark:border-white/15 dark:bg-white/5 dark:hover:border-gold"
               >
                 {chip.label}
                 <X className="h-3 w-3 text-muted dark:text-white/45" aria-hidden="true" />
@@ -336,7 +336,7 @@ export function ShopPage() {
             <button
               type="button"
               onClick={clearFilters}
-              className="min-h-8 px-2 text-[10px] font-semibold text-muted underline underline-offset-4 transition hover:text-ink dark:text-white/50 dark:hover:text-paper"
+              className="min-h-11 px-2 text-[10px] font-semibold text-muted underline underline-offset-4 transition hover:text-ink dark:text-white/50 dark:hover:text-paper"
             >
               Clear all
             </button>

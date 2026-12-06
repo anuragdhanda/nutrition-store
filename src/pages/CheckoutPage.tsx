@@ -262,7 +262,7 @@ export function CheckoutPage() {
                     <span className="text-muted dark:text-white/55">Want your address saved for next time?</span>
                     <Link
                       to="/login"
-                      className="inline-flex min-h-8 items-center gap-1 font-semibold underline decoration-line underline-offset-4 hover:decoration-gold"
+                      className="inline-flex min-h-11 items-center gap-1 font-semibold underline decoration-line underline-offset-4 hover:decoration-gold"
                     >
                       Sign in <ArrowRight className="h-3 w-3" aria-hidden="true" />
                     </Link>
@@ -568,7 +568,7 @@ export function CheckoutPage() {
                 href={whatsappLink('Hi Shri Ram Nutrition! I need help completing my checkout.')}
                 target="_blank"
                 rel="noreferrer"
-                className="mt-2 inline-flex min-h-10 w-full items-center justify-center gap-2 text-[11px] font-semibold text-success transition hover:underline"
+                className="mt-2 inline-flex min-h-11 w-full items-center justify-center gap-2 text-[11px] font-semibold text-success transition hover:underline"
               >
                 <MessageCircle className="h-3.5 w-3.5" aria-hidden="true" /> Need help? Message the store
               </a>

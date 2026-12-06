@@ -1,15 +1,12 @@
 import { useEffect } from 'react'
 import {
-  ArrowRight,
-  Bike,
   Home,
   Info,
-  Leaf,
   MessageCircle,
   Moon,
   Phone,
+  ShoppingCart,
   Sun,
-  UserRound,
   type LucideIcon,
 } from 'lucide-react'
 import { Link, useLocation } from 'react-router-dom'
@@ -22,13 +19,9 @@ import { useUiStore } from '@/store/uiStore'
 
 const menuLinks: { label: string; to: string; icon: LucideIcon }[] = [
   { label: 'Home', to: '/', icon: Home },
-  { label: 'Shop all', to: '/shop', icon: Bike },
-  { label: 'Weight gain', to: '/shop?goal=gain', icon: ArrowRight },
-  { label: 'Weight loss', to: '/shop?goal=loss', icon: Leaf },
-  { label: 'Real results', to: '/#results', icon: ArrowRight },
-  { label: 'Diet plans', to: '/diet-plans', icon: Bike },
-  { label: 'About us', to: '/about', icon: Info },
-  { label: 'My account', to: '/account', icon: UserRound },
+  { label: 'Shop', to: '/shop', icon: ShoppingCart },
+  { label: 'About', to: '/about', icon: Info },
+  { label: 'Contact', to: '/contact', icon: Phone },
 ]
 
 export function MobileMenuDrawer() {

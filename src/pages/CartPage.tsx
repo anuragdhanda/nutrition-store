@@ -177,7 +177,7 @@ export function CartPage() {
                               <button
                                 type="button"
                                 onClick={() => handleRemove(lineId, item.name)}
-                                className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded text-muted transition hover:bg-danger/10 hover:text-danger focus-ring"
+                                className="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded text-muted transition hover:bg-danger/10 hover:text-danger focus-ring"
                                 aria-label={`Remove ${item.name} from cart`}
                               >
                                 <Trash2 className="h-4 w-4" aria-hidden="true" />
@@ -205,7 +205,7 @@ export function CartPage() {
                               <button
                                 type="button"
                                 onClick={() => moveToWishlist(item)}
-                                className="inline-flex min-h-8 items-center gap-1.5 text-[10px] font-medium text-muted transition hover:text-ink dark:text-white/45 dark:hover:text-paper"
+                                className="inline-flex min-h-11 items-center gap-1.5 text-[10px] font-medium text-muted transition hover:text-ink dark:text-white/45 dark:hover:text-paper"
                               >
                                 <Heart className="h-3.5 w-3.5" aria-hidden="true" /> Move to wishlist
                               </button>
@@ -261,7 +261,7 @@ export function CartPage() {
                   )}
                   target="_blank"
                   rel="noreferrer"
-                  className="mt-2 inline-flex min-h-10 w-full items-center justify-center gap-2 text-[11px] font-semibold text-success transition hover:underline"
+                  className="mt-2 inline-flex min-h-11 w-full items-center justify-center gap-2 text-[11px] font-semibold text-success transition hover:underline"
                 >
                   <MessageCircle className="h-3.5 w-3.5" aria-hidden="true" /> Ask about this order
                 </a>

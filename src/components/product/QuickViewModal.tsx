@@ -84,7 +84,7 @@ function QuickViewContent({ product }: { product: Product }) {
                   key={option}
                   type="button"
                   onClick={() => setFlavor(option)}
-                  className={`min-h-9 rounded border px-3 text-xs transition focus-ring ${
+                  className={`min-h-11 rounded border px-3 text-xs transition focus-ring ${
                     flavor === option
                       ? 'border-ink bg-ink text-paper dark:border-paper dark:bg-paper dark:text-ink'
                       : 'border-line text-ink hover:border-ink dark:border-white/20 dark:text-paper dark:hover:border-gold'
@@ -107,7 +107,7 @@ function QuickViewContent({ product }: { product: Product }) {
                   key={option}
                   type="button"
                   onClick={() => setSize(option)}
-                  className={`min-h-9 rounded border px-3 text-xs transition focus-ring ${
+                  className={`min-h-11 rounded border px-3 text-xs transition focus-ring ${
                     size === option
                       ? 'border-ink bg-ink text-paper dark:border-paper dark:bg-paper dark:text-ink'
                       : 'border-line text-ink hover:border-ink dark:border-white/20 dark:text-paper dark:hover:border-gold'

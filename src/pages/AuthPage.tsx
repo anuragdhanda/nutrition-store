@@ -198,7 +198,7 @@ export function AuthPage() {
 
         <section className="order-1 flex items-center justify-center px-4 py-8 sm:px-6 sm:py-12 lg:order-2 lg:px-10">
           <div className="w-full max-w-md">
-            <Link to="/" className="inline-flex min-h-10 items-center gap-1.5 text-xs font-semibold text-muted transition hover:text-ink dark:text-white/50 dark:hover:text-paper">
+            <Link to="/" className="inline-flex min-h-11 items-center gap-1.5 text-xs font-semibold text-muted transition hover:text-ink dark:text-white/50 dark:hover:text-paper">
               <ArrowLeft className="h-4 w-4" aria-hidden="true" /> Back to the store
             </Link>
 
@@ -212,7 +212,7 @@ export function AuthPage() {
                     aria-selected={mode === option}
                     onClick={() => switchMode(option)}
                     className={cn(
-                      'min-h-10 rounded text-xs font-semibold transition focus-ring',
+                      'min-h-11 rounded text-xs font-semibold transition focus-ring',
                       mode === option
                         ? 'bg-ink text-paper dark:bg-paper dark:text-ink'
                         : 'text-muted hover:text-ink dark:text-white/50 dark:hover:text-paper',
@@ -309,7 +309,7 @@ export function AuthPage() {
                     <button
                       type="button"
                       onClick={() => setShowPassword((value) => !value)}
-                      className="absolute right-1 top-1/2 inline-flex h-9 w-9 -translate-y-1/2 items-center justify-center rounded text-muted transition hover:bg-soft hover:text-ink focus-ring dark:hover:bg-white/10 dark:hover:text-paper"
+                      className="absolute right-0.5 top-1/2 inline-flex h-11 w-11 -translate-y-1/2 items-center justify-center rounded text-muted transition hover:bg-soft hover:text-ink focus-ring dark:hover:bg-white/10 dark:hover:text-paper"
                       aria-label={showPassword ? 'Hide password' : 'Show password'}
                     >
                       {showPassword ? <EyeOff className="h-4 w-4" aria-hidden="true" /> : <Eye className="h-4 w-4" aria-hidden="true" />}
@@ -378,7 +378,7 @@ export function AuthPage() {
                           description: 'This frontend prototype uses any 6+ character password.',
                         })
                       }
-                      className="min-h-8 text-[11px] font-semibold text-muted underline decoration-line underline-offset-4 transition hover:text-ink hover:decoration-gold dark:text-white/50 dark:hover:text-paper"
+                      className="min-h-11 text-[11px] font-semibold text-muted underline decoration-line underline-offset-4 transition hover:text-ink hover:decoration-gold dark:text-white/50 dark:hover:text-paper"
                     >
                       Forgot password?
                     </button>
@@ -412,7 +412,7 @@ export function AuthPage() {
               href={whatsappLink('Hi Shri Ram Nutrition! I need help with my account.')}
               target="_blank"
               rel="noreferrer"
-              className="mx-auto mt-4 flex min-h-10 w-fit items-center gap-2 text-[11px] font-semibold text-success hover:underline"
+              className="mx-auto mt-4 flex min-h-11 w-fit items-center gap-2 text-[11px] font-semibold text-success hover:underline"
             >
               <MessageCircle className="h-3.5 w-3.5" aria-hidden="true" /> Need help? Message the store
             </a>

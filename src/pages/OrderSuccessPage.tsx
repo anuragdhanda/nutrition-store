@@ -64,7 +64,7 @@ export function OrderSuccessPage() {
             href={whatsappLink('Hi Shri Ram Nutrition! I need help finding my order confirmation.')}
             target="_blank"
             rel="noreferrer"
-            className="mt-4 inline-flex min-h-10 items-center gap-2 text-xs font-semibold text-success hover:underline"
+            className="mt-4 inline-flex min-h-11 items-center gap-2 text-xs font-semibold text-success hover:underline"
           >
             <MessageCircle className="h-4 w-4" aria-hidden="true" /> Ask the store
           </a>
@@ -236,7 +236,7 @@ export function OrderSuccessPage() {
                 )}
                 target="_blank"
                 rel="noreferrer"
-                className="mt-3 inline-flex min-h-10 w-full items-center justify-center gap-2 text-[11px] font-semibold text-success hover:underline"
+                className="mt-3 inline-flex min-h-11 w-full items-center justify-center gap-2 text-[11px] font-semibold text-success hover:underline"
               >
                 <MessageCircle className="h-3.5 w-3.5" aria-hidden="true" /> Message about this order
               </a>

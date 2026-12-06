@@ -14,7 +14,7 @@ export function FloatingActions() {
     <>
       <Link
         to="/contact"
-        className="fixed bottom-[84px] left-3 z-40 inline-flex min-h-10 items-center gap-2 rounded-full border border-line bg-paper px-3.5 text-[11px] font-semibold shadow-float transition hover:border-gold focus-ring dark:border-white/15 dark:bg-ink lg:bottom-6 lg:left-6"
+        className="fixed bottom-[84px] left-3 z-40 inline-flex min-h-11 items-center gap-2 rounded-full border border-line bg-paper px-3.5 text-[11px] font-semibold shadow-float transition hover:border-gold focus-ring dark:border-white/15 dark:bg-ink lg:bottom-6 lg:left-6"
       >
         <CalendarHeart className="h-4 w-4 text-gold" aria-hidden="true" />
         Free diet consultation

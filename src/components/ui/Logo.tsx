@@ -15,7 +15,7 @@ export function Logo({ className, compact = false }: LogoProps) {
   return (
     <Link
       to="/"
-      className={cn('inline-flex shrink-0 items-center gap-2.5 focus-ring', className)}
+      className={cn('inline-flex min-h-11 shrink-0 items-center gap-2.5 focus-ring', className)}
       aria-label="Shri Ram Nutrition home"
     >
       <img

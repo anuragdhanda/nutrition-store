@@ -32,6 +32,7 @@ const companyLinks = [
 ]
 
 const paymentLabels = ['UPI', 'Visa', 'Mastercard', 'RuPay', 'COD']
+const CURRENT_YEAR = new Date().getFullYear()
 
 export function Footer() {
   return (
@@ -166,7 +167,7 @@ export function Footer() {
               ))}
             </div>
             <p className="text-[11px] text-muted dark:text-white/45">
-              © {new Date().getFullYear()} Shri Ram Nutrition. All rights reserved.
+              © {CURRENT_YEAR} Shri Ram Nutrition. All rights reserved.
             </p>
           </div>
 

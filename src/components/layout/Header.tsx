@@ -4,11 +4,11 @@ import {
   Moon,
   Phone,
   Search,
-  ShoppingBag,
+  ShoppingCart,
   Sun,
   UserRound,
 } from 'lucide-react'
-import { Link, NavLink, useLocation } from 'react-router-dom'
+import { Link, NavLink } from 'react-router-dom'
 import { Logo } from '@/components/ui/Logo'
 import { NAV_LINKS, SITE } from '@/data/site'
 import { cn } from '@/lib/utils'
@@ -19,7 +19,7 @@ import { useWishlistStore } from '@/store/wishlistStore'
 function CountBadge({ count }: { count: number }) {
   if (count === 0) return null
   return (
-    <span className="absolute -right-1 -top-1 inline-flex h-[18px] min-w-[18px] items-center justify-center rounded-full bg-gold px-1 font-sans text-[10px] font-bold leading-none text-ink">
+    <span className="absolute -right-1 -top-1 inline-flex h-[18px] min-w-[18px] items-center justify-center rounded-full bg-black px-1 font-sans text-[10px] font-bold leading-none text-white">
       {count > 9 ? '9+' : count}
     </span>
   )
@@ -34,7 +34,6 @@ export function Header() {
   const openMobileMenu = useUiStore((state) => state.openMobileMenu)
   const theme = useUiStore((state) => state.theme)
   const toggleTheme = useUiStore((state) => state.toggleTheme)
-  const location = useLocation()
 
   return (
     <header className="sticky top-0 z-50 border-b border-line bg-paper/95 backdrop-blur-md dark:border-white/10 dark:bg-ink/95">
@@ -55,12 +54,13 @@ export function Header() {
             <NavLink
               key={link.label}
               to={link.to}
+              end={link.to === '/'}
               className={({ isActive }) =>
                 cn(
-                  'relative py-2 text-xs font-medium transition hover:text-muted dark:hover:text-white/70',
-                  isActive && link.to !== '/shop' && location.pathname === link.to
-                    ? 'text-ink dark:text-paper'
-                    : 'text-ink/80 dark:text-paper/80',
+                  'relative flex min-h-11 items-center text-xs font-medium transition-colors',
+                  isActive
+                    ? "text-ink after:absolute after:bottom-2 after:left-0 after:right-0 after:h-px after:bg-[#C9A24B] dark:text-paper"
+                    : 'text-muted hover:text-ink dark:text-white/55 dark:hover:text-paper',
                 )
               }
             >
@@ -133,7 +133,7 @@ export function Header() {
             className="relative inline-flex h-11 w-11 items-center justify-center rounded-md transition hover:bg-soft focus-ring dark:hover:bg-white/10"
             aria-label={`Open cart${cartCount ? `, ${cartCount} items` : ''}`}
           >
-            <ShoppingBag className="h-5 w-5" aria-hidden="true" />
+            <ShoppingCart className="h-6 w-6" aria-hidden="true" />
             <CountBadge count={cartCount} />
           </button>
         </div>

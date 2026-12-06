@@ -24,12 +24,10 @@ export const SITE = {
 } as const
 
 export const NAV_LINKS = [
-  { label: 'Shop all', to: '/shop' },
-  { label: 'Weight gain', to: '/shop?goal=gain' },
-  { label: 'Weight loss', to: '/shop?goal=loss' },
-  { label: 'Real results', to: '/#results' },
-  { label: 'Diet plans', to: '/diet-plans' },
+  { label: 'Home', to: '/' },
+  { label: 'Shop', to: '/shop' },
   { label: 'About', to: '/about' },
+  { label: 'Contact', to: '/contact' },
 ] as const
 
 export const ANNOUNCEMENTS = [

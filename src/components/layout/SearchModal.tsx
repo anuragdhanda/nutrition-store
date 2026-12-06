@@ -70,7 +70,7 @@ export function SearchModal() {
           <button
             type="button"
             onClick={() => setQuery('')}
-            className="absolute right-16 top-1/2 inline-flex h-8 w-8 -translate-y-1/2 items-center justify-center rounded-full text-muted hover:bg-soft dark:hover:bg-white/10"
+            className="absolute right-16 top-1/2 inline-flex h-11 w-11 -translate-y-1/2 items-center justify-center rounded-full text-muted hover:bg-soft dark:hover:bg-white/10"
             aria-label="Clear search"
           >
             <X className="h-4 w-4" aria-hidden="true" />
@@ -78,7 +78,7 @@ export function SearchModal() {
         )}
         <button
           type="submit"
-          className="absolute right-1.5 top-1/2 min-h-9 -translate-y-1/2 rounded bg-ink px-3 text-xs font-semibold text-paper transition hover:bg-ink/90 dark:bg-paper dark:text-ink"
+          className="absolute right-1 top-1/2 min-h-11 -translate-y-1/2 rounded bg-ink px-3 text-xs font-semibold text-paper transition hover:bg-ink/90 dark:bg-paper dark:text-ink"
         >
           Search
         </button>
@@ -96,7 +96,7 @@ export function SearchModal() {
                   setQuery(term)
                   inputRef.current?.focus()
                 }}
-                className="min-h-9 rounded-full border border-line px-3.5 text-xs transition hover:border-ink hover:bg-soft focus-ring dark:border-white/20 dark:hover:border-gold dark:hover:bg-white/5"
+                className="min-h-11 rounded-full border border-line px-3.5 text-xs transition hover:border-ink hover:bg-soft focus-ring dark:border-white/20 dark:hover:border-gold dark:hover:bg-white/5"
               >
                 {term}
               </button>

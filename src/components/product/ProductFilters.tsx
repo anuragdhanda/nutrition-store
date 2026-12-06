@@ -36,7 +36,7 @@ function FilterSection({
       <button
         type="button"
         onClick={() => setOpen((value) => !value)}
-        className="flex min-h-8 w-full items-center justify-between gap-3 text-left focus-ring"
+        className="flex min-h-11 w-full items-center justify-between gap-3 text-left focus-ring"
         aria-expanded={open}
       >
         <span className="font-display text-[11px] font-semibold uppercase tracking-[0.16em]">{title}</span>
@@ -86,7 +86,7 @@ export function ProductFilters({
         <button
           type="button"
           onClick={onClear}
-          className="inline-flex min-h-9 items-center gap-1.5 text-[11px] font-medium text-muted transition hover:text-ink focus-ring dark:text-white/50 dark:hover:text-paper"
+          className="inline-flex min-h-11 items-center gap-1.5 text-[11px] font-medium text-muted transition hover:text-ink focus-ring dark:text-white/50 dark:hover:text-paper"
         >
           <RotateCcw className="h-3 w-3" aria-hidden="true" /> Clear all
         </button>
@@ -103,7 +103,7 @@ export function ProductFilters({
               key={option.value}
               type="button"
               onClick={() => onChange('goal', option.value as Goal | 'all')}
-              className={`min-h-9 rounded border px-3 text-[11px] font-medium transition focus-ring ${
+              className={`min-h-11 rounded border px-3 text-[11px] font-medium transition focus-ring ${
                 filters.goal === option.value
                   ? 'border-ink bg-ink text-paper dark:border-paper dark:bg-paper dark:text-ink'
                   : 'border-line hover:border-ink dark:border-white/20 dark:hover:border-gold'
@@ -121,7 +121,7 @@ export function ProductFilters({
           <button
             type="button"
             onClick={() => onChange('category', 'all')}
-            className={`flex min-h-10 w-full items-center gap-2.5 rounded px-1.5 text-left text-xs transition hover:bg-soft dark:hover:bg-white/5 ${
+            className={`flex min-h-11 w-full items-center gap-2.5 rounded px-1.5 text-left text-xs transition hover:bg-soft dark:hover:bg-white/5 ${
               filters.category === 'all' ? 'font-semibold' : 'text-muted dark:text-white/60'
             }`}
             aria-pressed={filters.category === 'all'}
@@ -137,7 +137,7 @@ export function ProductFilters({
               key={category.slug}
               type="button"
               onClick={() => onChange('category', category.slug as CategorySlug | 'all')}
-              className={`flex min-h-10 w-full items-center gap-2.5 rounded px-1.5 text-left text-xs transition hover:bg-soft dark:hover:bg-white/5 ${
+              className={`flex min-h-11 w-full items-center gap-2.5 rounded px-1.5 text-left text-xs transition hover:bg-soft dark:hover:bg-white/5 ${
                 filters.category === category.slug
                   ? 'font-semibold'
                   : 'text-muted dark:text-white/60'
@@ -164,7 +164,7 @@ export function ProductFilters({
               max={6000}
               value={filters.minPrice}
               onChange={(event) => setPrice(Number(event.target.value) || 0, filters.maxPrice)}
-              className="input-base h-10 text-xs"
+              className="input-base h-11 text-xs"
               aria-label="Minimum price"
             />
           </label>
@@ -176,7 +176,7 @@ export function ProductFilters({
               max={6000}
               value={filters.maxPrice}
               onChange={(event) => setPrice(filters.minPrice, Number(event.target.value) || 6000)}
-              className="input-base h-10 text-xs"
+              className="input-base h-11 text-xs"
               aria-label="Maximum price"
             />
           </label>
@@ -222,7 +222,7 @@ export function ProductFilters({
                 key={preset.label}
                 type="button"
                 onClick={() => setPrice(preset.min, preset.max)}
-                className={`min-h-8 rounded-full border px-2.5 text-[10px] transition focus-ring ${
+                className={`min-h-11 rounded-full border px-2.5 text-[10px] transition focus-ring ${
                   active
                     ? 'border-gold bg-gold/15 text-ink dark:text-gold'
                     : 'border-line text-muted hover:border-ink dark:border-white/15 dark:text-white/55 dark:hover:border-gold'
@@ -240,7 +240,7 @@ export function ProductFilters({
           {visibleBrands.map((brand) => (
             <label
               key={brand}
-              className="flex min-h-10 cursor-pointer items-center gap-2.5 rounded px-1.5 text-xs transition hover:bg-soft dark:hover:bg-white/5"
+              className="flex min-h-11 cursor-pointer items-center gap-2.5 rounded px-1.5 text-xs transition hover:bg-soft dark:hover:bg-white/5"
             >
               <input
                 type="checkbox"
@@ -258,7 +258,7 @@ export function ProductFilters({
           <button
             type="button"
             onClick={() => setShowAllBrands((value) => !value)}
-            className="mt-2 min-h-9 text-[11px] font-semibold text-ink underline decoration-line underline-offset-4 hover:decoration-gold dark:text-paper"
+            className="mt-2 min-h-11 text-[11px] font-semibold text-ink underline decoration-line underline-offset-4 hover:decoration-gold dark:text-paper"
           >
             {showAllBrands ? 'Show fewer brands' : `Show all ${brands.length} brands`}
           </button>
@@ -272,7 +272,7 @@ export function ProductFilters({
               key={flavor}
               type="button"
               onClick={() => toggleListValue('flavors', flavor)}
-              className={`min-h-8 rounded-full border px-2.5 text-[10px] transition focus-ring ${
+              className={`min-h-11 rounded-full border px-2.5 text-[10px] transition focus-ring ${
                 filters.flavors.includes(flavor)
                   ? 'border-ink bg-ink text-paper dark:border-paper dark:bg-paper dark:text-ink'
                   : 'border-line text-muted hover:border-ink dark:border-white/15 dark:text-white/55 dark:hover:border-gold'
@@ -287,7 +287,7 @@ export function ProductFilters({
           <button
             type="button"
             onClick={() => setShowAllFlavors((value) => !value)}
-            className="mt-2.5 min-h-9 text-[11px] font-semibold underline decoration-line underline-offset-4 hover:decoration-gold"
+            className="mt-2.5 min-h-11 text-[11px] font-semibold underline decoration-line underline-offset-4 hover:decoration-gold"
           >
             {showAllFlavors ? 'Show fewer flavours' : 'Show more flavours'}
           </button>
@@ -299,7 +299,7 @@ export function ProductFilters({
           {[0, 4, 4.5].map((rating) => (
             <label
               key={rating}
-              className="flex min-h-10 cursor-pointer items-center gap-2.5 rounded px-1.5 text-xs transition hover:bg-soft dark:hover:bg-white/5"
+              className="flex min-h-11 cursor-pointer items-center gap-2.5 rounded px-1.5 text-xs transition hover:bg-soft dark:hover:bg-white/5"
             >
               <input
                 type="radio"
@@ -317,7 +317,7 @@ export function ProductFilters({
       </FilterSection>
 
       <FilterSection title="Availability">
-        <label className="flex min-h-10 cursor-pointer items-center gap-2.5 rounded px-1.5 text-xs transition hover:bg-soft dark:hover:bg-white/5">
+        <label className="flex min-h-11 cursor-pointer items-center gap-2.5 rounded px-1.5 text-xs transition hover:bg-soft dark:hover:bg-white/5">
           <input
             type="checkbox"
             checked={filters.inStockOnly}
@@ -332,7 +332,7 @@ export function ProductFilters({
         <button
           type="button"
           onClick={onClear}
-          className="flex min-h-10 w-full items-center justify-center gap-2 rounded border border-line text-[11px] font-semibold transition hover:border-ink dark:border-white/20 dark:hover:border-gold"
+          className="flex min-h-11 w-full items-center justify-center gap-2 rounded border border-line text-[11px] font-semibold transition hover:border-ink dark:border-white/20 dark:hover:border-gold"
         >
           <RotateCcw className="h-3 w-3" aria-hidden="true" /> Reset filters
         </button>
